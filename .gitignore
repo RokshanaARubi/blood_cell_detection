@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+dataset/
+output_image.jpg
+
+*.h5
+*.pt
+*.pth
